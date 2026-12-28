@@ -1,0 +1,1 @@
+console.log('Navigated to playwright.dev');
